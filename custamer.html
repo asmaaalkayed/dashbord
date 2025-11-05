@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>custamers | Dashbord</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/fromwork.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+        window.onload = function () {
+            setTimeout(function () {
+                document.getElementById("loader").style.display = "none";
+
+            }, 1500)
+        };
+    </script>
+</head>
+
+<body>
+    <div class="" id="loader">
+        <img src="/assets/images/icons8-code.gif" alt="">
+
+    </div>
+
+    <div class="main-wapper">
+        <nav class="fixed-top ">
+            <header class="header d-flex justify-content-between py-2">
+                <div class="right-header d-flex align-content-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="/">لوحة تحكم المتجر</a>
+                    </div>
+                    <div class="px-3">
+                        <a href="#" class="icons "><i class="fa-solid fa-bars-progress" id="sidebar-toggle"></i></a>
+                    </div>
+                    <form action="" class="d-none d-md-block">
+                        <input type="text" class="form-control input-dash " placeholder="اكتب اسم المنتج للبحث">
+                    </form>
+                </div>
+
+
+
+
+
+                <div class="left-header d-flex align-content-center gap-3 p-3">
+                    <div class="icons d-flex gap-3">
+                        <a href="" class=" position-relative bell"><i class="fa-regular fa-bell"></i></a>
+                        <a href="" class="position-relative envelope "><i class="fa-regular fa-envelope"></i></a>
+                        <a href="" class="position-relative dots"><i class="fa-regular fa-comment-dots"></i></a>
+                        <a href="" class="position-relative user"><i class="fa-regular fa-user"></i></a>
+                    </div>
+                    <div class="avatar">
+                        <img src="assets/images/photo_2025-08-05_17-50-49.jpg" alt="">
+                    </div>
+                    <a href=""><i class="fa-solid fa-ellipsis-vertical active-users"></i></a>
+                </div>
+
+            </header>
+        </nav>
+        <div class="sidebar" id="sidebar">
+            <div class="profile">
+                <img width="80" src="/assets/images/photo_2025-08-05_17-50-49.jpg" alt="">
+                <h3>مديرة المتجر</h3>
+            </div>
+            <ul class="ul-sidebar">
+                <li class="mb-2 active">
+                    <i class="fa-solid fa-house-user "></i>
+                    <a href="index.html" class="m-r-10">الصفحة الرئيسية</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-tags"></i>
+                    <a href="" class="m-r-10"> تصنيفات المنتجات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-clipboard-list"></i>
+                    <a href="" class="m-r-10">الطلبات </a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-users"></i>
+                    <a href="" class="m-r-10"> العملاء</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-chart-line"></i>
+                    <a href="" class="m-r-10"> الاحصائيات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-blog"></i>
+                    <a href="blog.html" class="m-r-10"> المدونة</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-star"></i>
+                    <a href="" class="m-r-10"> التقييمات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-cog"></i>
+                    <a href="" class="m-r-10">الاعدادات </a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-envelope"></i>
+                    <a href="" class="m-r-10"> الرسائل</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fas fa-user-shield"></i>
+                    <a href="" class="m-r-10"> الصلاحيات</a>
+                </li>
+
+            </ul>
+        </div>
+        <div class="content p-3" id="content">
+            <div class="onner-content p-3">
+                <div class="contanir-fluid customer">
+
+                    <h4> <i class="fas fa-users"></i> قائمة العملاء</h4>
+
+                    <button type="button" class="btn btn-customer1 mx-auto  my-3 px-5 " data-bs-toggle="modal"
+                        data-bs-target="#exampleModal">
+                        +إضافة عميل جديد
+                    </button>
+                    <div class="row">
+                        <div class="col">
+                            <div class="card customer p-3">
+                                <table id="example" class="display ">
+                                    <thead>
+                                        <tr>
+                                            <th>الصورة</th>
+                                            <th>الاسم</th>
+                                            <th>الحالة</th>
+                                            <th>البريد الإلكتروني</th>
+                                            <th>رقم الهاتف</th>
+                                            <th>تاريخ التسجيل</th>
+                                            <th>إجراءات</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>يامن احمد </td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                فعال
+                                            </td>
+                                            <td>yamen.ahmad@email.com</td>
+                                            <td>+963 039 000 000</td>
+                                            <td>2025-05-11</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delet-studant">حذف</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-studant">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>ليلى الحسن</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+
+                                                فعال
+                                            </td>
+                                            <td>layla.hassan@email.com</td>
+                                            <td>+963 987 654 321</td>
+                                            <td>2025-07-25</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>محمد علي</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-danger" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>غير فعال
+                                            </td>
+                                            <td>m.ali@email.com</td>
+                                            <td>+963 654 321 987</td>
+                                            <td>2025-07-20</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>سارة ناصر</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>sara.nasser@email.com</td>
+                                            <td>+963 321 654 987</td>
+                                            <td>2025-07-15</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>خالد مصطفى</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>khaled.mostafa@email.com</td>
+                                            <td>+963 789 123 456</td>
+                                            <td>2025-07-10</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>نور الهدى</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>nour.elhoda@email.com</td>
+                                            <td>+963 456 789 123</td>
+                                            <td>2025-07-05</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>يوسف جمال</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-danger" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> غير فعال
+                                            </td>
+                                            <td>youssef.jamal@email.com</td>
+                                            <td>+49 678 901 234</td>
+                                            <td>2025-06-20</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>هند سمير</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+                                            </td>
+                                            <td>hind.samir@email.com</td>
+                                            <td>+49 345 678 901</td>
+                                            <td>2025-06-15</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>رغد جاري</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>raghad.jare@email.com</td>
+                                            <td>+49 345 678 901</td>
+                                            <td>2025-07-15</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td> احمدالاحمد</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+
+
+                                            </td>
+                                            <td>ahmad.ahmad@email.com</td>
+                                            <td>+49 345 678 901</td>
+                                            <td>2025-06-1</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>سلام عقيل</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+                                            </td>
+                                            <td>salam.aqel@email.com</td>
+                                            <td>+49 345 678 901</td>
+                                            <td>2025-09-20</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td> روز</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+                                            </td>
+                                            <td>rose.samir@email.com</td>
+                                            <td>+49 345 678 901</td>
+                                            <td>2025-06-15</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td> شغف المصري</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+                                            </td>
+                                            <td>shagaf.masre@email.com</td>
+                                            <td>+94 345 678 901</td>
+                                            <td>2025-05-11</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td> طيف الروح</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>taef.@email.com</td>
+                                            <td>+93 305 098 231</td>
+                                            <td>2025-06-15</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td>سالي الانورة</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>فعال
+                                            </td>
+                                            <td>saly.samir@email.com</td>
+                                            <td>+49 398 686 941</td>
+                                            <td>2025-03-4</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تعديل </a></li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td><img src="/assets/images/avatar.p.jpg" alt="avatar" /></td>
+                                            <td> ادم اشعد</td>
+                                            <td>
+                                                <div style="width: 10px ; height: 10px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div> فعال
+                                            </td>
+                                            <td>adem.asaad@email.com</td>
+                                            <td>+49 333 688 701</td>
+                                            <td>2025-05-5</td>
+                                            <td>
+                                                <div class="dropdown">
+                                                    <button
+                                                        class="btn btn-secondary dropdown-toggle btn-customer btn-sm"
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        الاجراء
+                                                    </button>
+                                                    <ul class="dropdown-menu ">
+                                                        <li><a class="dropdown-item" href="#">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#edit-studant">تعديل </a>
+                                                        </li>
+                                                        <li><a class="dropdown-item" href="#"> التفاصيل </a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- add student -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 style="color: white; font-weight: bold;" class="modal-title fs-5" id="exampleModalLabel">إضافة
+                        عميل جديد</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label section-title">اسم العميل</label>
+                                <input type="text" class="form-control styil-input"
+                                    placeholder="الرجاء إدخال اسم العميل">
+
+
+                            </div>
+
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">البريد الإلكتروني </label>
+                                <input type="email" class="form-control styil-input" placeholder="الرجاء إدخال البريد">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">رقم الهاتف</label>
+                                <input type="text" class="form-control styil-input" placeholder="الرجاء إدخال الرقم">
+
+                            </div>
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">رقم العميل</label>
+                                <input type="text" class="form-control styil-input" placeholder="الرجاء إدخال الرقم">
+
+                            </div>
+                        </div>
+                        <div>
+                            <label class="form-label section-title">التفاصيل</label>
+                            <textarea class="form-control styil-input" name="" id=""></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="formFile" class="form-label section-title">تحميل صورة العميل </label>
+                            <input class="form-control styil-input" type="file" id="formFile">
+                        </div>
+
+                        <div class=" modal-footer">
+                            <button type="button" class="btn color1" data-bs-dismiss="modal">إغلاق</button>
+                            <button type="button" class="btn color1">حفظ بيانات العميل</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end add student -->
+
+
+
+    <!-- edit student -->
+    <div class="modal fade" id="edit-studant" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 style="color: white; font-weight: bold;" class="modal-title fs-5" id="exampleModalLabel">تعديل
+                        بيانات العميل </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label section-title">اسم العميل</label>
+                                <input type="text" class="form-control styil-input"
+                                    placeholder="الرجاء إدخال اسم العميل" value="يامن  احمد">
+
+
+                            </div>
+
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">البريد الإلكتروني </label>
+                                <input type="email" class="form-control styil-input" placeholder="الرجاء إدخال البريد"
+                                    value="yamen.ahmad@email.com">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">رقم الهاتف</label>
+                                <input type="text" class="form-control styil-input" placeholder="الرجاء إدخال الرقم"
+                                    value="+963 987 654 321">
+
+                            </div>
+                            <div class=" mb-3 col">
+                                <label class="form-label section-title">رقم العميل</label>
+                                <input type="text" class="form-control styil-input" placeholder="الرجاء إدخال الرقم"
+                                    value="5">
+
+                            </div>
+                        </div>
+                        <div>
+                            <label class="form-label section-title">التفاصيل</label>
+                            <textarea class="form-control styil-input" name="" id=""></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="formFile" class="form-label section-title">تحميل صورة العميل </label>
+                            <input class="form-control styil-input" type="file" id="formFile">
+                        </div>
+
+                        <div class=" modal-footer">
+                            <button type="button" class="btn color1" data-bs-dismiss="modal">إغلاق</button>
+                            <button type="button" class="btn color1">حفظ بيانات العميل</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end edit student -->
+    <!-- delet student -->
+    <div class="modal fade" id="delet-studant" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 style="color: white; font-weight: bold;" class="modal-title fs-5" id="exampleModalLabel">حذف
+                        بيانات العميل </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <p style="color: #C98787;" class="text-center fs-2 alert ">هل انت متأكد من عملية الحذف</p>
+
+                        <div class=" modal-footer">
+                            <button type="button" class="btn color1" data-bs-dismiss="modal">إلغاء</button>
+                            <button type="button" class="btn color1"> نعم</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end edit student -->
+
+    <script src="assets/js/datatables.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="assets/js/bootstrap.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
